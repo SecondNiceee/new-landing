@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Акция — страхование ипотеки в Сбербанке: квартира за 1 ₽</title>
+  <meta name="description" content="Страхование квартиры — 1 ₽ при оформлении страхования жизни и здоровья для ипотеки в Сбербанке. Быстро, дистанционно, по требованиям банка." />
+  <link rel="icon" href="#" />
+  <style>
+    :root{--bg:#f6fbff;--card:#ffffff;--muted:#6b7280;--accent:#0b63d6;--accent-600:#0357c2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.45;background:var(--bg);color:#0f172a}
+    .container{max-width:980px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:64px;height:64px;background:linear-gradient(135deg,var(--accent),#66a6ff);border-radius:12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{font-size:22px;margin:0}
+    p.lead{color:var(--muted);margin:8px 0 0}
+
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:22px}
+    .card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(11,99,214,0.06)}
+
+    .price{font-size:48px;font-weight:800;color:var(--accent);line-height:1}
+    .byline{color:var(--muted);margin-top:6px}
+
+    form .row{display:flex;gap:10px}
+    form input, form select{width:100%;padding:12px;border-radius:10px;border:1px solid #dde7f8;font-size:15px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--accent);color:white;font-weight:600;border:none;cursor:pointer}
+    .small{font-size:13px;color:var(--muted)}
+
+    .features{display:flex;gap:12px;margin-top:14px}
+    .feat{flex:1;padding:12px;border-radius:10px;border:1px solid #e6eefc;background:linear-gradient(180deg,rgba(11,99,214,0.03),transparent)}
+    .faq{margin-top:18px}
+    .faq h3{margin:0 0 8px;font-size:16px}
+    .contact{margin-top:18px;font-size:15px}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr;}
+      .logo{width:56px;height:56px}
+    }
+
+    .success{display:none;padding:18px;border-radius:10px;background:#ecffef;border:1px solid #b8f0c1;color:#065f24;margin-top:12px}
+    .note{font-size:13px;color:var(--muted);margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">SD</div>
+      <div>
+        <h1>Страхование ипотеки — квартира за 1 ₽</h1>
+        <p class="lead">При оформлении страхования жизни и здоровья по ипотеке в Сбербанке — стоимость страховки квартиры всего 1 рубль.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+            <div>
+              <div class="price">1 ₽</div>
+              <div class="byline">Страхование квартиры при ипотеке в Сбербанке</div>
+            </div>
+            <div style="text-align:right">
+              <div class="small">Страхование жизни и здоровья — по сниженной цене</div>
+              <div class="small">Электронный полис — подходит для Сбербанка</div>
+            </div>
+          </div>
+
+          <div class="features">
+            <div class="feat">
+              <strong>Дистанционно</strong>
+              <div class="small">Оформление онлайн, без личных визитов</div>
+            </div>
+            <div class="feat">
+              <strong>Быстро</strong>
+              <div class="small">Расчёт за 5–15 минут</div>
+            </div>
+            <div class="feat">
+              <strong>Юридически</strong>
+              <div class="small">Подходит под требования Сбербанка</div>
+            </div>
+          </div>
+
+          <div class="faq">
+            <h3>Частые вопросы</h3>
+            <details>
+              <summary>Подходит ли полис для Сбербанка?</summary>
+              <p class="small">Да — отправляем вам электронный полис, который принимается банком.</p>
+            </details>
+            <details>
+              <summary>Сколько занимает оформление?</summary>
+              <p class="small">От 5 до 30 минут в зависимости от данных по страхователю.</p>
+            </details>
+            <details>
+              <summary>Почему 1 рубль?</summary>
+              <p class="small">Это временная акция от страховой компании при условии оформления страхования жизни и здоровья.</p>
+            </details>
+          </div>
+
+          <div class="contact">
+            <strong>Контакты:</strong>
+            <div class="small">WhatsApp / Телефон: <a href="tel:+79053350109">+7 905 335 01 09</a></div>
+            <div class="small">Email: <a href="mailto:strahovoydrug.ru">strahovoydrug.ru</a></div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h3 style="margin-top:0">Как это работает — 4 шага</h3>
+          <ol class="small">
+            <li>Оставляете заявку на сайте</li>
+            <li>Мы делаем индивидуальный расчёт</li>
+            <li>Вы подтверждаете — оформляем полисы</li>
+            <li>Получаете электронный полис на email / WhatsApp</li>
+          </ol>
+          <p class="note">Полис принимается Сбербанком в личном кабинете. Акция ограничена по времени.</p>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Получить расчёт</h3>
+          <form id="leadForm">
+            <div style="margin-bottom:10px">
+              <label class="small">Имя</label>
+              <input type="text" name="name" placeholder="Иван" required />
+            </div>
+            <div style="margin-bottom:10px">
+              <label class="small">Телефон</label>
+              <input type="tel" name="phone" placeholder="+7 9__ ___ __ __" pattern="\\+?\\d{7,15}" required />
+            </div>
+            <div style="margin-bottom:10px">
+              <label class="small">Email (необязательно)</label>
+              <input type="email" name="email" placeholder="name@example.com" />
+            </div>
+            <div style="margin-bottom:10px">
+              <label class="small">Банк / Сумма кредита (необязательно)</label>
+              <input type="text" name="notes" placeholder="Сбербанк, 5 000 000 ₽" />
+            </div>
+
+            <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
+              <button class="btn" type="submit">Получить расчёт</button>
+              <div style="flex:1" class="small">Мы не передаём ваши данные третьим лицам. Политика конфиденциальности доступна по запросу.</div>
+            </div>
+
+            <div class="success" id="success">Спасибо! Мы свяжемся с вами в течение 15 минут.</div>
+          </form>
+
+          <p class="small" style="margin-top:12px">Цена по акции: <strong>квартира — 1 ₽</strong>. Жизнь и здоровье — индивидуально.</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h4 style="margin:0 0 8px">Гарантии</h4>
+          <p class="small">Работаем официально. Электронные полисы, соответствующие требованиям банков. Поддержка по WhatsApp.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      © 2025 «Выгодное страхование ипотеки» — +7 905 335 01 09 — strahovoydrug.ru
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById('leadForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      // простая валидация
+      const data = new FormData(form);
+      const name = data.get('name');
+      const phone = data.get('phone');
+      if(!name || !phone){
+        alert('Пожалуйста, заполните имя и телефон.');
+        return;
+      }
+      // Здесь можно отправить данные на ваш сервер через fetch.
+      // Для демо — покажем успешное сообщение.
+      document.getElementById('success').style.display = 'block';
+      form.reset();
+
+      // имитация отправки: лог в консоль
+      console.log('Lead sent', {name, phone, email: data.get('email'), notes: data.get('notes')});
+
+      // Если нужно — открываем ссылку WhatsApp с предзаполненным сообщением
+      // const text = encodeURIComponent(`Заявка на расчёт страховки. Имя: ${name}. Телефон: ${phone}.`);
+      // window.open('https://wa.me/79053350109?text=' + text, '_blank');
+    });
+  </script>
+</body>
+</html>
